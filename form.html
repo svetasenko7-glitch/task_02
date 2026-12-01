@@ -1,0 +1,105 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Форма</title>
+    <link rel="stylesheet" href="./css/style.css" />
+  </head>
+  <body>
+    <div class="container">
+      <header>
+        <span>Мой сайт</span>
+      </header>
+
+      <nav>
+        <ul>
+          <li><a href="./index.html">Главная</a></li>
+          <li><a href="./shop.html">Магазин</a></li>
+          <li><a href="./program.html">О программе</a></li>
+          <li>
+            <a class="active" aria-current="page" href="./form.html">Форма</a>
+          </li>
+        </ul>
+      </nav>
+
+      <main>
+        <h1 id="top">Оформление заказа</h1>
+
+        <!-- Якоря внутри страницы -->
+        <p>
+          <a href="#order">Форма заказа</a> ·
+          <a href="#contacts">Контакты</a>
+        </p>
+
+        <h3 id="order">Форма заказа</h3>
+
+        <form action="https://www.google.com" target="_blank">
+          <input type="hidden" name="_subject" value="Отзыв о заказе" />
+
+          <p>
+            <label for="fio">ФИО:</label><br />
+            <input
+              type="text"
+              id="fio"
+              name="fio"
+              placeholder="Иванов Иван Иванович"
+              required
+            />
+          </p>
+
+          <p>
+            <label for="rating">Оценка (1–10):</label><br />
+            <input
+              type="number"
+              id="rating"
+              name="rating"
+              min="1"
+              max="10"
+              value="5"
+              required
+            />
+          </p>
+
+          <p>
+            Способ получения:<br />
+            <label>
+              <input type="radio" name="delivery" value="courier" checked />
+              Курьером
+            </label>
+            <label>
+              <input type="radio" name="delivery" value="pickup" />
+              Самовывоз
+            </label>
+          </p>
+
+          <p>
+            Рекомендуете?:<br />
+            <label>
+              <input type="radio" name="recommend" value="да" checked />
+              Да
+            </label>
+            <label>
+              <input type="radio" name="recommend" value="нет" />
+              Нет
+            </label>
+          </p>
+
+          <p>
+            <input type="submit" value="Отправить" />
+            <input type="reset" value="Сбросить" />
+          </p>
+        </form>
+
+        <h3 id="contacts">Контакты</h3>
+        <p>Email: svsenko@edu.hse.ru</p>
+
+        <a href="#top">к началу страницы</a>
+      </main>
+
+      <footer>
+        <p>© Все права защищены, 2026</p>
+      </footer>
+    </div>
+  </body>
+</html>
