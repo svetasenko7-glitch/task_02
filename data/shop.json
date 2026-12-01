@@ -1,0 +1,14 @@
+[
+  { "id": "1",  "title": "Товар 1",  "vendor_code": "SKU-001", "description": "Короткое описание 1", "price": 1200, "img": "./images/product_1.jpg" },
+  { "id": "2",  "title": "Товар 2",  "vendor_code": "SKU-002", "description": "Короткое описание 2", "price": 850,  "img": "./images/product_2.jpg" },
+  { "id": "3",  "title": "Товар 3",  "vendor_code": "SKU-003", "description": "Короткое описание 3", "price": 2400, "img": "./images/product_3.jpg" },
+  { "id": "4",  "title": "Товар 4",  "vendor_code": "SKU-004", "description": "Короткое описание 4", "price": 990,  "img": "./images/product_4.jpg" },
+  { "id": "5",  "title": "Товар 5",  "vendor_code": "SKU-005", "description": "Короткое описание 5", "price": 3100, "img": "./images/product_5.jpg" },
+  { "id": "6",  "title": "Товар 6",  "vendor_code": "SKU-006", "description": "Короткое описание 6", "price": 1490, "img": "./images/product_6.jpg" },
+  { "id": "7",  "title": "Товар 7",  "vendor_code": "SKU-007", "description": "Короткое описание 7", "price": 560,  "img": "./images/product_7.jpg" },
+  { "id": "8",  "title": "Товар 8",  "vendor_code": "SKU-008", "description": "Короткое описание 8", "price": 780,  "img": "./images/product_8.jpg" },
+  { "id": "9",  "title": "Товар 9",  "vendor_code": "SKU-009", "description": "Короткое описание 9", "price": 1990, "img": "./images/product_9.jpg" },
+  { "id": "10", "title": "Товар 10", "vendor_code": "SKU-010", "description": "Короткое описание 10", "price": 4500, "img": "./images/product_10.jpg" },
+  { "id": "11", "title": "Товар 11", "vendor_code": "SKU-011", "description": "Короткое описание 11", "price": 670,  "img": "./images/product_11.jpg" },
+  { "id": "12", "title": "Товар 12", "vendor_code": "SKU-012", "description": "Короткое описание 12", "price": 1250, "img": "./images/product_12.jpg" }
+]
